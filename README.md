@@ -2,7 +2,7 @@
 
 > :video_game: Game for [Node Knockout 2016](https://www.nodeknockout.com/) hackathon
 
-Link do game: [dumplings.2016.nodeknockout.com](http://dumplings.2016.nodeknockout.com)
+Link do game: [dumplings.2016.nodeknockout.com](https://web.archive.org/web/20161117121310/http://dumplings.2016.nodeknockout.com)
 
 ## Team Details
 
@@ -26,7 +26,7 @@ We have 4 years of experience:<br/>
 - https://github.com/nko5/dumplings - 2015
 - https://github.com/rumblex/nodeknockout2016-dumplings - 2016
 
-Feel free to vote for today: http://dumplings.2016.nodeknockout.com/
+Feel free to vote for today: https://web.archive.org/web/20161117121310/http://dumplings.2016.nodeknockout.com
 ```
 
 ## Entry Details
